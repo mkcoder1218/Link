@@ -1,0 +1,5 @@
+{
+  "name": "LinkVault",
+  "description": "A clean and efficient personal link manager with local storage persistence.",
+  "requestFramePermissions": []
+}
